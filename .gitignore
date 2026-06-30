@@ -1,0 +1,14 @@
+# Maven/Java build outputs
+/target/
+/out/
+
+# Compiled bytecode
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+

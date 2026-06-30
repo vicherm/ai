@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Main" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="cz.vicher.ai.Main" />
+    <module name="ai" />
+    <option name="PROGRAM_PARAMETERS" value="C:/Users/vichermi/models/tiny-random-gpt2/model.safetensors" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2" />
+  </configuration>
+</component>
+
